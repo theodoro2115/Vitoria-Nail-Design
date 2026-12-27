@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vitória Nail Design · Alongamento, gel e cuidados para suas unhas</title>
+  <meta name="description" content="Alongamento de unhas, esmaltação em gel, manicure e pedicure com agendamento online, no estabelecimento ou em domicílio.">
+  <meta name="theme-color" content="#811043">
+  <link rel="icon" href="/static/img/favicon.png">
+  <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body>
+<a class="skip" href="#agendar">Ir para o agendamento</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio">
+      <img src="/static/img/logo.png" alt="Logo Viiks Nails" width="62" height="53">
+      <span><b>Vitória</b><small>Nail Design</small></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg class="i"><use href="/static/img/icons.svg#bars"></use></svg>
+    </button>
+    <nav id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#agendar">Agendar horário</a>
+      <a href="#contato">Contato</a>
+      <a href="#meu-horario" class="account-link"><svg class="i"><use href="/static/img/icons.svg#user"></use></svg><span id="account-label">Minha conta</span></a>
+      <div class="socials" data-socials></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Alongamento · Gel · Manicure e pedicure</p>
+        <h1>Suas unhas, <em>do seu jeito</em></h1>
+        <p class="lead">Atendimento com hora marcada, no estabelecimento ou na sua casa. Escolha o serviço, o dia e o horário em poucos minutos.</p>
+        <div class="actions">
+          <a class="btn light" href="#agendar">Agendar horário</a>
+          <a class="btn ghost" href="#servicos">Conhecer os serviços</a>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <figure class="arch big"><img src="/static/img/hero-1.webp" alt="Alongamento com francesinha azul-marinho"></figure>
+        <figure class="arch small"><img src="/static/img/hero-2.webp" alt="Unhas decoradas em vermelho com brilho"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section">
+    <div class="wrap about">
+      <figure class="portrait reveal"><img src="/static/img/vitoria.webp" alt="Vitória Souza, nail designer" loading="lazy"></figure>
+      <div class="reveal">
+        <p class="eyebrow">Sobre</p>
+        <h2>Vitória Souza</h2>
+        <p id="about-text" class="prose"></p>
+        <ul class="perks">
+          <li><svg class="i"><use href="/static/img/icons.svg#gem"></use></svg>Nail art personalizada</li>
+          <li><svg class="i"><use href="/static/img/icons.svg#gem"></use></svg>Aplicação de pedrarias</li>
+          <li><svg class="i"><use href="/static/img/icons.svg#gem"></use></svg>Hora marcada, sem fila</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="section tint">
+    <div class="wrap">
+      <p class="eyebrow center">Serviços</p>
+      <h2 class="center">Escolha o seu cuidado</h2>
+      <div class="chips" id="service-filters"></div>
+      <div class="cards" id="services"></div>
+      <div class="guide">
+        <h3>Entenda os procedimentos</h3>
+        <details open><summary>O que é o alongamento</summary><p data-guide="guide_extension"></p></details>
+        <details><summary>Técnicas utilizadas</summary><p data-guide="guide_techniques"></p></details>
+        <details><summary>Manutenção</summary><p data-guide="guide_maintenance"></p></details>
+        <details><summary>Cuidados em casa</summary><p data-guide="guide_care"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="section">
+    <div class="wrap">
+      <p class="eyebrow center">Catálogo</p>
+      <h2 class="center">Trabalhos e inspirações</h2>
+      <div class="chips" id="gallery-filters"></div>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section id="agendar" class="section wine">
+    <div class="wrap narrow">
+      <p class="eyebrow center">Agendamento online</p>
+      <h2 class="center">Reserve seu horário</h2>
+      <div class="panel" id="wizard">
+        <ol class="steps" id="steps"></ol>
+        <div id="step-body"></div>
+        <div class="wizard-nav">
+          <button type="button" class="btn outline" id="back">Voltar</button>
+          <button type="button" class="btn" id="next">Continuar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="meu-horario" class="section tint">
+    <div class="wrap narrow">
+      <p class="eyebrow center">Área da cliente</p>
+      <h2 class="center">Meus horários</h2>
+      <div class="panel" id="account"></div>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <div class="wrap">
+      <p class="eyebrow center">Contato</p>
+      <h2 class="center">Fale com a gente</h2>
+      <div class="contact" id="contact"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="/static/img/logo.png" alt="" width="110" height="94" loading="lazy">
+    <p>Vitória Nail Design</p>
+    <div class="socials" data-socials></div>
+    <small>© <span id="year"></span> Vitória Souza. Todos os direitos reservados. · <a href="/admin">Área da profissional</a></small>
+  </div>
+</footer>
+<a class="fab" data-whatsapp target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg class="i"><use href="/static/img/icons.svg#whatsapp"></use></svg></a>
+<dialog id="lightbox" class="lightbox"></dialog>
+<dialog id="details" class="modal"></dialog>
+<noscript><p class="noscript">Ative o JavaScript para agendar.</p></noscript>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/site.js"></script>
+</body>
+</html>

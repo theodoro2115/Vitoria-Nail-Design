@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#811043">
+  <title>Painel · Vitória Nail Design</title>
+  <link rel="icon" href="/static/img/favicon.png">
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+<main id="login" hidden>
+  <form class="login-card" id="login-form">
+    <img src="/static/img/logo.png" alt="Vitória Nail Design" width="150">
+    <h1>Área da profissional</h1>
+    <label class="field"><span>Senha</span><input type="password" id="password" required autocomplete="current-password"></label>
+    <button class="btn light" type="submit">Entrar</button>
+    <a href="/">Voltar ao site</a>
+  </form>
+</main>
+<div id="app" hidden>
+  <header class="bar">
+    <a href="/" class="brand"><img src="/static/img/logo.png" alt="" width="52"><b>Painel</b></a>
+    <div class="bar-actions">
+      <button type="button" id="bell" class="icon-btn" aria-label="Notificações" aria-expanded="false">
+        <svg class="i"><use href="/static/img/icons.svg#bell"></use></svg><span id="unread" hidden></span>
+      </button>
+      <button type="button" id="logout" class="icon-btn" aria-label="Sair"><svg class="i"><use href="/static/img/icons.svg#right-from-bracket"></use></svg></button>
+    </div>
+    <div id="notifications" hidden></div>
+  </header>
+  <nav class="tabs" id="tabs"></nav>
+  <p id="wa-warning" class="notice" hidden>WhatsApp automático não configurado: nenhuma mensagem é enviada sozinha. Use o botão de envio manual em cada aprovação (veja o README).</p>
+  <main id="view"></main>
+</div>
+<dialog id="modal"></dialog>
+<script src="/static/js/common.js"></script>
+<script src="/static/js/admin.js"></script>
+</body>
+</html>
